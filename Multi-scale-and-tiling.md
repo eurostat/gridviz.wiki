@@ -8,7 +8,7 @@ A good indicator to determine when a gridded dataset is no longer pertinent for 
 
 For multi-scale visualisations, two approaches are possible: Discrete and continuous zooming.
 
-### Discrete zoom levels
+### Discrete zooming
 
 A predefined set of zoom levels are defined. The application shows only these zoom levels (with possibly some smooth transition when changing them). For each zoom level, the gridded dataset to show is defined, possibly different for each zoom level.
 
@@ -18,7 +18,7 @@ In practice, a gridded dataset could be defined that way:
 
 This approach is adopted by most of the web mapping systems, based on the web mercator projection, 20 zoom levels and a factor 2 between consecutive zoom levels. See [here](https://gis.stackexchange.com/questions/7430/).
 
-### Continuous zoom levels
+### Continuous zooming
 
 The scale dimension is continuous. The application can show an infinite number of zoom levels. The scale line is decomposed into discrete intervals with a suitable gridded dataset defined for each of them.
 
@@ -26,17 +26,20 @@ In practice, a gridded dataset could be defined that way:
 
 `myApp.gridData([value], [zoomMin], [zoomMax])` where [`zoomMin`, `zoomMax`] is the zoom interval when to show the data.
 
-
 ### Choice
 
-Continuous approach.
+<TODO> discuss and decide on the approach to adopt.
 
 # Tiling
 
-TODO Limit: for very high resolution, need for tiling
-TODO explain principle
+It is not pertinent to download and render an entire gridded dataset: Only the part of the dataset which concern the space portion that is being visualised is necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
 
-TODO requirements
-tiling scheme
-format
+Implementing tiling requires the following elements:
+
+- A tiling scheme, which defines how a grid is decomposed into chunks. The chunks should have a pertinent size, neither to large, nor too small. The tiling scheme should be described in such a way that it is known by gridviz tool (that is it should be able to get the necessary data for each space portion). It should be independant from the CRS, so that it can be used with different datasets.
+- A format, that is thin enough for data transfer and fast to parse/decode on the client side
+- A tiling library to tile some input gridded datasets and publish them on the server side so that it can be consumed by a gridviz client.
+- Enhanced capabilities of the client to be able to retrieve, decode and render gridded tiled data. A cache structure on the client side might be necessary, to store and index the downloaded tiles and avoid requesting them several times.
+
+TODO detail
 
