@@ -1,4 +1,4 @@
-# Multi-scale visualisation
+## Multi-scale visualisation
 
 For an efficient exploration of the data across scales, the application should show data which are pertinent for all visualisation zoom levels. It should offer the possibility to define different gridded datasets (and styles) depending on the zoom level. In general, higher resolution grids should be shown for larger scales - and larger resolution grids should be shown for small scales.
 
@@ -30,7 +30,7 @@ In practice, a gridded dataset could be defined that way:
 
 <TODO> discuss and decide on the approach to adopt.
 
-# Tiling
+## Tiling
 
 It is not pertinent to download and render an entire gridded dataset: Only the part of the dataset which concern the space portion that is being visualised is necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
 
