@@ -12,9 +12,9 @@ For multi-scale visualisations, two approaches are possible: Discrete and contin
 
 A predefined set of zoom levels are defined. The application shows only these zoom levels (with possibly some smooth transition when changing them). For each zoom level, the gridded dataset to show is defined, possibly different for each zoom level.
 
-In practice:
-`myApp.setData(myDataset, zoomLevel)`
+In practice, a gridded dataset could be defined that way:
 
+`myApp.gridData([value], [zoomLevel])` where `zoomLevel` is the zoom level when to show the data.
 
 This approach is adopted by most of the web mapping systems, based on the web mercator projection, 20 zoom levels and a factor 2 between consecutive zoom levels. See [here](https://gis.stackexchange.com/questions/7430/).
 
@@ -22,15 +22,18 @@ This approach is adopted by most of the web mapping systems, based on the web me
 
 The scale dimension is continuous. The application can show an infinite number of zoom levels. The scale line is decomposed into discrete intervals with a suitable gridded dataset defined for each of them.
 
-In practice:
-`myApp.setData(myDataset, zoomLevelMin, zoomLevelMax)`
+In practice, a gridded dataset could be defined that way:
+
+`myApp.gridData([value], [zoomMin], [zoomMax])` where [`zoomMin`, `zoomMax`] is the zoom interval when to show the data.
 
 
-TODO
-Limit: for very high resolution, need for tiling
+### Choice
+
+Continuous approach.
 
 # Tiling
 
+TODO Limit: for very high resolution, need for tiling
 TODO explain principle
 
 TODO requirements
