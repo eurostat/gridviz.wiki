@@ -9,7 +9,8 @@ Make contours, from geotiff data: https://observablehq.com/@d3/geotiff-contours-
 
 
 
-Some high-level requirements
+# Some high-level requirements
+
 - A visualisation tool for gridded statistics on the web based on vector web-mapping approach (dynamic client-side on-the-fly rendering).
 - High level of genericity: The tool should be reusable for any kind of gridded statistics. It should comply with grids defined in any CRS, for any resolution (rounded) and any geographical extent (European or national).
 - Only squared grid cells.
