@@ -31,7 +31,8 @@ Make contours, from geotiff data: https://observablehq.com/@d3/geotiff-contours-
 ...
 
 
-State of play
+### State of play
+
 List of some existing tools and techniques for inspiration, as examples (good or bad), on interactive visualisation of gridded statistics.
 
 http://bl.ocks.org/letmaik/e71eae5b3ae9e09f8aeb288c3b95230b - Starting point for using a canvas grid with Leaflet
@@ -63,3 +64,44 @@ NASA Earth Data: https://sedac.ciesin.columbia.edu/search/data?contains=Gridded
 
 
 See: https://www.eea.europa.eu/data-and-maps/explore-interactive-maps/land-take-2000-2018 Here is an example of extremely rich and detailled gridded dataset which cannot be visualised properly with current techniques. This provides an interesting application case for the future viewer.
+
+
+
+
+
+### Tiled grid statistics
+
+To ensure sufficient performance of the grid visualisation, it is necessary to tile the input cell statistics in order to request and render only the cells that are within the viewport.
+
+Such tiled dataset for geostat population is available on: \\s-est-tpol\workspace\gridstat\data\pop_grid_tiled\pop_grid_<year>_<res>km\<x>\<y>.csv
+
+where:
+
+<year> is the year, 2011 or 2006,
+<res> is the grid resolution in km, among {100,50,20,10,5,2,1},
+<x> and <y> are the position of the tile in the tile frame. The axis orientation is from left to right and bottom to top. The origin position of the tiling frame is (0,0), the origin position of the LAEA CRS,
+Each tile contains a maximum of 256*256 grid cells.
+
+Each file lists the x,y and value of the grid cells contained in the tile. The x and y coordinates are expressed in the tile space (this is to ensure the file size is reduced).
+
+Conversion formula
+The viewer need to retrieve the tiles that are within the viewport (xGeoMin, yGeoMin, xGeoMax, yGeoMax). The tiles (Tx,Ty) to retrieve are those within [TxMin,TxMax] x [TyMin,TyMax] set, where:
+
+TxMin = E( (xGeoMin - origin.x ) / (res * 256 )
+
+TxMax = E( (xGeoMax - origin.x ) / (res * 256 ) +1
+
+where res is the cell resolution, origin.x is the x coordinate of the origin point.  For TyMin and TyMax, similar formula can be used.
+
+
+
+The formula to compute the cell geographic coordinates from its coordinates in the tile is:
+
+xGeo = res * ( Tx * 256 + x ) + origin.x
+
+where res is the cell resolution, x is the coordinate of the cell in the tile, Tx is the x position of the tile in the tiling frame, and origin.x is the x coordinate of the origin point of the tiling frame (usually (0,0) ). For Ygeo, a similar formula can be used.
+
+Code
+Tool to produce tiled datasets of gridded statistics: https://github.com/eurostat/JGiscoTools/blob/master/src/main/java/eu/europa/ec/eurostat/jgiscotools/gridstat/tiling/GridStatTiler.java
+
+Process to produce tiled geostat population grid: https://github.com/eurostat/JGiscoTools/blob/master/src/main/java/eu/europa/ec/eurostat/jgiscotools/zzz/grid/PopGridTiling.java
