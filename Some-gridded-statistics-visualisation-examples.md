@@ -37,3 +37,5 @@ Composition
 At each grid cell, show a symbol (like a pie chart) giving some composition. For example, the population composition by age.
 
 graduated symbol map
+
+http://bostonography.com/2013/halftones-walsh-connolly/
