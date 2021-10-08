@@ -4,7 +4,6 @@ Kernel smoothing / heat map
 This allow showing major trends in spatial distribution, removing the MAUP effect.
 
 
-
 See:
 
 https://www.insee.fr/en/statistiques/fichier/3635545/imet131-l-chapitre-8.pdf
