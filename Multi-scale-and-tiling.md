@@ -1,8 +1,8 @@
 ## Multi-scale visualisation
 
-For an efficient exploration of the data across scales, the application should show data which are pertinent for all visualisation zoom levels. It should offer the possibility to define different gridded datasets (and styles) depending on the zoom level. In general, higher resolution grids should be shown for larger scales - and larger resolution grids should be shown for small scales.
+For an efficient exploration across scales, the application should show suitable data for each zoom level. It should offer the possibility to define different gridded datasets (and styles) depending on the zoom level. In general, higher resolution grids should be shown for larger scales - and larger resolution grids should be shown for small scales.
 
-A good indicator to determine when a gridded dataset is no longer pertinent for a zoom level is its resolution compared to screen pixel size:
+A good indicator to determine if a gridded dataset is suitable for a zoom level is its resolution compared to screen pixel size:
 - If the grid cells are smaller than the screen pixels, then a lower resolution grid should be shown instead.
 - If the grid cells are too large (more than 50 screen pixels for example), then a higher resolution grid should be shown (if available of course). In such case, it gets also possible to show more information for each grid cell, such as for example a composition or a combination of several values.
 
@@ -20,7 +20,7 @@ This approach is adopted by most of the web mapping systems, based on the web me
 
 ### Continuous zooming
 
-The scale dimension is continuous. The application can show an infinite number of zoom levels. The scale line is decomposed into discrete intervals with a suitable gridded dataset defined for each of them.
+The scale dimension is continuous: The application can show an infinite number of zoom levels. The scale line is decomposed into discrete intervals with a suitable gridded dataset defined for each of them.
 
 In practice, a gridded dataset could be defined that way:
 
@@ -29,17 +29,27 @@ In practice, a gridded dataset could be defined that way:
 ### Choice
 
 <TODO> discuss and decide on the approach to adopt.
+For gridviz, continuous zooming seems to be the most suitable approach.
 
 ## Tiling
 
-It is not pertinent to download and render an entire gridded dataset: Only the part of the dataset which concern the space portion that is being visualised is necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
+It is not always pertinent and efficient to download and render an entire gridded dataset. For large datasets, the application will have to download, decode and render large amount of data, which could result in significant performance loss. In fact, only the part of the dataset which concern the space portion that is being visualised is necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
 
 Implementing tiling requires the following elements:
 
-- A tiling scheme, which defines how a grid is decomposed into chunks. The chunks should have a pertinent size, neither to large, nor too small. The tiling scheme should be described in such a way that it is known by gridviz tool (that is it should be able to get the necessary data for each space portion). It should be independant from the CRS, so that it can be used with different datasets.
+- A tiling scheme, which defines how a grid is decomposed into chunks. The chunks should have a pertinent size, neither too large, nor too small. The tiling scheme should be described in such a way that it is known by gridviz tool (that is it should be able to get the necessary data for each space portion). It should be independant from the CRS, so that it can be used with different datasets.
 - A format, that is thin enough for data transfer and fast to parse/decode on the client side
 - A tiling library to tile some input gridded datasets and publish them on the server side so that it can be consumed by a gridviz client.
 - Enhanced capabilities of the client to be able to retrieve, decode and render gridded tiled data. A cache structure on the client side might be necessary, to store and index the downloaded tiles and avoid requesting them several times.
 
-TODO detail
+### Tiling scheme proposition
 
+TODO
+
+### Format proposition
+
+TODO
+
+### Client
+
+TODO
