@@ -31,6 +31,8 @@ For a geographic extent (xMin, xMax, yMin, yMax), the tiles to retrieve are with
 - yTMax = Floor( (yMax-y0)/(R.S) )
 
 
+
+
 # Format proposition
 
 For the tile format, a first simple encoding would be CSV, with the following columns:
@@ -53,12 +55,18 @@ For the tiled structure, the tiles are organised to be retrieved easily, indexed
 - The tile size **S**.
 - The list of statistical values provided, and any useful information on them.
 
+
+
+
 # Producing tiled grid
 
 This section describes the process and tools to make tiled grids from input grids.
 
 In Java:
 https://github.com/eurostat/JGiscoTools/tree/master/modules/gproc/src/main/java/eu/europa/ec/eurostat/jgiscotools/gisco_processes/gridtiling
+
+
+
 
 # Handling a tiled grid on client side
 
