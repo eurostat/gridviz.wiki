@@ -1,4 +1,4 @@
-This page presents GridViz tiling mecanism.
+This page presents Gridviz tiling mecanism.
 
 # Why
 
@@ -95,4 +95,4 @@ The management of tiled data should work in the following way:
 - Get the missing tile from **baseURL/xT/yT.csv**. Once received, check cache size: If cache full, clear oldest unused tile. Then store newly downloaded tile and display it.
 - For the display of tiles, decode the position of all cells using the formula above and send the retrieved cells to the rendering engine. The rendering engine should thus be asked to handle one the cells within the view, which should not be so numerous thanks to the tiling and thus relativelly fast to render.
 
-For the rendering, see [this page](https://github.com/eurostat/gridviz/wiki/Custom-styling)
+For the rendering, see [this page](https://github.com/eurostat/gridviz/wiki/Gridviz-styling)
