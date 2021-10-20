@@ -50,6 +50,8 @@ https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
 
 ![](https://raw.githubusercontent.com/riatelab/linemap/master/img/mordor2.png)
 
+![](https://camo.githubusercontent.com/69feb21aeb13f1b04f4bd9e3f1e9beea93c3f94f6b3bea765bf71260ee97777d/68747470733a2f2f6d746d782e6769746875622e696f2f626c6f672f636172746f5f6c69676e65735f66696c65732f6669677572652d68746d6c2f6c796f6e5f706f702d312e706e67)
+
 See: https://github.com/riatelab/linemap
 
 # 3D
