@@ -3,17 +3,25 @@ Gridded statistics are most of the time shown using color shade variations. This
 TODO
 
 
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate.png)
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.png)
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing.png)
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
+# Size - color - shape
+
+Image result for bertin visualisation lines
+Combination size/color
+bivariate legend key
+
+
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.png)
+
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_color.png)
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate.png)
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.png)
 
 
 # Kernel smoothing / heat map
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing.png)
 
 This allow showing major trends in spatial distribution, removing the MAUP effect.
 
@@ -25,17 +33,12 @@ https://www.insee.fr/en/statistiques/fichier/3635545/imet131-l-chapitre-8.pdf
 
 https://www.researchgate.net/publication/262605807_Kernel_density_estimation_and_hotspot_mapping_Examining_the_influence_of_interpolation_method_grid_cell_size_and_bandwidth_on_crime_forecasting
 
-# Proportional symbols (aka "bubble maps")
-Image result for bertin visualisation lines
-Combination size/color
-bivariate legend key
-
  
-
-# Bivariate color scale - size/color
 
 
 # 3D
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
 
 Image result for population map 3d
 
@@ -51,6 +54,12 @@ On the use of orientation to show changes: https://www.washingtonpost.com/graphi
 # Composition
 At each grid cell, show a symbol (like a pie chart) giving some composition. For example, the population composition by age.
 
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
+
 # Graduated symbol map
 
 http://bostonography.com/2013/halftones-walsh-connolly/
+
+# Lines
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
