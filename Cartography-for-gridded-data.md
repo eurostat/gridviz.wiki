@@ -46,7 +46,9 @@ http://bostonography.com/2013/halftones-walsh-connolly/
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
 
-https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/spike.png)
+
+See: https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
 
 ![](https://raw.githubusercontent.com/riatelab/linemap/master/img/mordor2.png)
 
@@ -59,6 +61,8 @@ See: https://github.com/riatelab/linemap
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
 
 
-# Animation
+# Animation - orientation - stream
 
-https://ihcantabria.github.io/Leaflet.CanvasLayer.Field/example_VectorFieldAnim_With_ScalarField.html
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/animation.png)
+
+See: https://ihcantabria.github.io/Leaflet.CanvasLayer.Field/example_VectorFieldAnim_With_ScalarField.html
