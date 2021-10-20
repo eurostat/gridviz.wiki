@@ -38,9 +38,9 @@ See: https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
 
 See: https://github.com/riatelab/linemap
 
-[](https://raw.githubusercontent.com/ColCarroll/ridge_map/master/examples/boston.png)
+[](https://miro.medium.com/max/2400/1*Ykyf7xIIvXh9GiuMdTI8AQ.png)
 
-See: https://github.com/ColCarroll/ridge_map
+See: https://github.com/ColCarroll/ridge_map and https://towardsdatascience.com/beautiful-ridge-maps-with-python-640906a30e10
 
 
 
