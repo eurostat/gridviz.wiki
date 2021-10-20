@@ -44,7 +44,27 @@ Implementing tiling requires the following elements:
 
 ### Tiling scheme proposition
 
-TODO
+The tiling scheme relies on the following information:
+
+- A predefined CRS, which does not need to be explicitelly defined but should be documented. Example: ETRS89-LAEA CRS.
+- The geographic coordinates of the bottom left point of the tiling grid **(x0, y0)**.
+- The resolution of the grid **R**, in ground unit. Example: 1000m
+- The size of the tiles **S**, in number of grid cells by raw/column. The tiles are supposed to be squared. Example: 256.
+
+The tiles are numbered from 0, starting from the first tile on the top right of the origin point, and is incremented going north and east. Each tile thus has a pair of coordinates **(xT, yT)** in the tiling scheme, which allows locating and retrieving it it.
+
+For a tile **(xT, yT)**, the geographic extent is then:
+- xMin = x0 + R*S*xT
+- xMax = x0 + R*S*(xT+1)
+- yMin = y0 + R*S*yT
+- yMax = y0 + R*S*(yT+1)
+
+For a geographic extent (xMin, xMax, yMin, yMax), the tiles to retrieve are within [xTMin,xTMax]*[yTMin,yTMax] where:
+- xTMin = Floor( (xMin-x0)/(R*S) )
+- xTMax = Floor( (xMax-x0)/(R*S) )
+- yTMin = Floor( (yMin-y0)/(R*S) )
+- yTMax = Floor( (yMax-y0)/(R*S) )
+
 
 ### Format proposition
 
