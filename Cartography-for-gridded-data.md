@@ -10,13 +10,13 @@ Combination size/color
 bivariate legend key
 
 
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.jpg)
 
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_color.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_color.jpg)
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate.png)
 
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.jpg)
 
 
 # Kernel smoothing / heat map
