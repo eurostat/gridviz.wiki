@@ -2,6 +2,8 @@ Gridded statistics are most of the time shown using color shade variations. This
 
 # Color and size
 
+Grid cells can be shown with different colors, size or both combined.
+
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.jpg)
 
 Bivariate maps:
