@@ -16,3 +16,5 @@ Rendering function: draw(cells).
 TODO
 example for already known styles
 
+Make contours, from geotiff data: https://observablehq.com/@d3/geotiff-contours-ii
+
