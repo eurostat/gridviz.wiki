@@ -90,4 +90,18 @@ For the tiled structure, the tiles are organised to be retrieved easily, indexed
 
 ### Client
 
-TODO
+This section describes the mechanisms allowing the client to handle such tiled grid data.
+
+A tiled gridded dataset is set to the client with a predefined zoom range. The client thus need to be able to store information on which dataset has to be shown for which zoom range. When the client zoom level changes, the datasets defined for this particular zoom level should be retrieved and displayed.
+
+When a tiled gridded dataset is set, the first step should be to retrieve the information provided in the **baseURL/index.json** file, which will allow displaying the gridded dataset correctly.
+
+The client should have a cache structure for tiled datasets, allowing to keep some downloaded tiles on the client side. Not all data should be kept, to ensure the client memory is not filled. Thus this cache should have a limited size and rely on a FIFO structure in order to release the least recently downloaded tiles.
+
+The management of tiled data should work in the following way:
+- When the zoom level and/or x,y position of the viewshed changes then:
+- Get the geographic extent of the viewshed (xMin, xMax, yMin, yMax)
+- Get the coordinates of the tiles corresponding to this extent (see formula above) [xTMin,xTMax]*[yTMin,yTMax]
+- For each tile (xT,yT), check if it is in the cache. If it is, display it else:
+- Get the missing tile. Once received, check cache size: If cache full, clear oldest downloaded tile. Then store newly downloaded tile and display it.
+- For the display of tiles, decode the position of all cells using the formula above and send the retrieved cells to the rendering engine.
