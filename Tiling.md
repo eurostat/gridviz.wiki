@@ -1,5 +1,3 @@
-## Tiling
-
 It is not always pertinent and efficient to download and render an entire gridded dataset. For large datasets, the application will have to download, decode and render large amount of data, which could result in significant performance loss. In fact, only the part of the dataset which concern the space portion that is being visualised is necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
 
 Implementing tiling requires the following elements:
@@ -9,7 +7,7 @@ Implementing tiling requires the following elements:
 - A tiling library to tile some input gridded datasets and publish them on the server side so that it can be consumed by a gridviz client.
 - Enhanced capabilities of the client to be able to retrieve, decode and render gridded tiled data. A cache structure on the client side might be necessary, to store and index the downloaded tiles and avoid requesting them several times.
 
-### Tiling scheme proposition
+# Tiling scheme proposition
 
 The tiling scheme relies on the following information:
 
@@ -33,7 +31,7 @@ For a geographic extent (xMin, xMax, yMin, yMax), the tiles to retrieve are with
 - yTMax = Floor( (yMax-y0)/(R*S) )
 
 
-### Format proposition
+# Format proposition
 
 For the tile format, a first simple encoding would be CSV, with the following columns:
 - 2 columns **x** and **y**, giving the coordinates **(xt,yt)** of the grid cell **within the tile**. These coordinate values should thus be within [0,S-1].
@@ -55,7 +53,7 @@ For the tiled structure, the tiles are organised to be retrieved easily, indexed
 - The tile size **S**.
 - The list of statistical values provided, and any useful information on them.
 
-### Client
+# Client
 
 This section describes the mechanisms allowing the client to handle such tiled grid data.
 
