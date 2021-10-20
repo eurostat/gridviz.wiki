@@ -1,10 +1,10 @@
 Gridded statistics are most of the time shown using color shade variations. This page lists possible more advanced cartographic technics for more advanced visualisations.
 
-# Size - color
+# Color and size
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.jpg)
 
-Bivariate maps.
+Bivariate maps:
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_color.jpg)
 
@@ -16,15 +16,21 @@ Bivariate maps.
 
 See: http://bostonography.com/2013/halftones-walsh-connolly/
 
-
+Shape can also be used to differenciate the cells.
 
 # Composition
+
 At each grid cell, show a symbol (like a pie chart) giving some composition. For example, the population composition by age.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
 
+Possible implementations:
+- Donuts
+- Pie charts
+- Flags
+- Stripped circles
 
-# Line - spike - ridge
+# Line/spike/ridge maps
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
 
@@ -50,15 +56,23 @@ Kernel smoothing allows showing major trends in spatial distribution. Such map i
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing.png)
 
-https://github.com/riatelab/tanaka
+See https://www.insee.fr/en/statistiques/fichier/3635545/imet131-l-chapitre-8.pdf and https://www.researchgate.net/publication/262605807_Kernel_density_estimation_and_hotspot_mapping_Examining_the_influence_of_interpolation_method_grid_cell_size_and_bandwidth_on_crime_forecasting
 
-https://observablehq.com/@d3/geotiff-contours-ii
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing2.png)
 
-http://www.dwtkns.com/density/
+See https://www.inwt-statistics.com/read-blog/the-representation-of-corona-incidence-figures-in-space-and-time.html and https://www.inwt-statistics.com/read-blog/covid-19_heat-map_of-local_7-day_incidences_over_time.html and https://cran.r-project.org/web/packages/Kernelheaping/index.html
 
-See:
-- https://www.insee.fr/en/statistiques/fichier/3635545/imet131-l-chapitre-8.pdf
-- https://www.researchgate.net/publication/262605807_Kernel_density_estimation_and_hotspot_mapping_Examining_the_influence_of_interpolation_method_grid_cell_size_and_bandwidth_on_crime_forecasting
+Contour maps
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/contours.png)
+
+See https://observablehq.com/collection/@d3/d3-contour
+
+[](https://raw.githubusercontent.com/riatelab/tanaka/master/img/circle.png)
+
+See https://github.com/riatelab/tanaka
+
+See http://www.dwtkns.com/density/
 
 
 
