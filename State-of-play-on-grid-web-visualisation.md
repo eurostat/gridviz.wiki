@@ -1,4 +1,4 @@
-This page lists of some existing tools and techniques for inspiration, as examples (good or bad), on interactive visualisation of gridded statistics.
+This page lists of some existing tools and techniques for inspiration, as examples (good or not so good), on interactive visualisation of gridded statistics.
 
 - http://bl.ocks.org/letmaik/e71eae5b3ae9e09f8aeb288c3b95230b - Starting point for using a canvas grid with Leaflet
 - https://dancooksonresearch.carto.com/u/dancookson/viz/49ca276c-adf9-454a-8f64-0ccf0e46eed0/embed_map - Based on raster data - no client side rendering. Mechanisms to allow mouse over tooltips with values (based on UTF grids approach certainly).
