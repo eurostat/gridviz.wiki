@@ -1,4 +1,4 @@
-This page present the tiling mecanism of GridViz.
+This page presents GridViz tiling mecanism.
 
 # Why
 
