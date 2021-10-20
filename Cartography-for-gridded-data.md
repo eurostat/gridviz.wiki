@@ -5,7 +5,6 @@ TODO
 
 # Size - color - shape
 
-Image result for bertin visualisation lines
 Combination size/color
 bivariate legend key
 
