@@ -1,6 +1,6 @@
 Gridded statistics are most of the time shown using color shade variations. This page lists possible more advanced cartographic technics for more advanced visualisations.
 
-# Size - color - shape
+# Size - color
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.jpg)
 
@@ -11,6 +11,10 @@ Bivariate maps.
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate.png)
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.jpg)
+
+[](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
+
+See: http://bostonography.com/2013/halftones-walsh-connolly/
 
 
 # Kernel smoothing - contours
@@ -31,20 +35,13 @@ See:
 
 
 
-
-# Orientation / color value / size
-On the use of orientation to show changes: https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
-
 # Composition
 At each grid cell, show a symbol (like a pie chart) giving some composition. For example, the population composition by age.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
 
-# Graduated symbol map
 
-http://bostonography.com/2013/halftones-walsh-connolly/
-
-# Line - spike
+# Line - spike - ridge
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
 
@@ -58,12 +55,21 @@ See: https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
 
 See: https://github.com/riatelab/linemap
 
+[](https://raw.githubusercontent.com/ColCarroll/ridge_map/master/examples/boston.png)
+
+See: https://github.com/ColCarroll/ridge_map
+
 # 3D
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
 
+# Orientation - stream - animation
 
-# Animation - orientation - stream
+Orientation can be used to show changes.
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/orientation.png)
+
+See: https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/animation.png)
 
