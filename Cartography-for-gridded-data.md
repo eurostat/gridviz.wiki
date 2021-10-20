@@ -13,13 +13,15 @@ Bivariate maps.
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.jpg)
 
 
-# Kernel smoothing
+# Kernel smoothing - contours
 
 Kernel smoothing allows showing major trends in spatial distribution. Such map is sometimes called "heat map".
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing.png)
 
 https://github.com/riatelab/tanaka
+
+https://observablehq.com/@d3/geotiff-contours-ii
 
 http://www.dwtkns.com/density/
 
