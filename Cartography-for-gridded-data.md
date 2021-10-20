@@ -6,53 +6,55 @@ Grid cells can be shown with different colors, size or both combined.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.jpg)
 
-Bivariate maps:
-
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_color.jpg)
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate.png)
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.jpg)
 
-[](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
+![](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
 
-See: http://bostonography.com/2013/halftones-walsh-connolly/
+See http://bostonography.com/2013/halftones-walsh-connolly/
 
-Shape can also be used to differenciate the cells.
+NB: Different cell shapes could also be used to differenciate them.
 
 # Composition
 
-At each grid cell, show a symbol (like a pie chart) giving some composition. For example, the population composition by age.
+For statistical variables showing a breakdown of a total (example: population by gender, age group, GDP per NACE code, etc.) such composition can be shown by decomposing the grid cell symbol into different pieces and showing them differently.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
 
 Possible implementations:
-- Donuts
 - Pie charts
+- Donuts
 - Flags
 - Stripped circles
 
+(TODO insert image)
+
 # Line/spike/ridge maps
+
+Grid cells are displayed by raw, as a line.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/spike.png)
 
-See: https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
+See https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
 
 ![](https://raw.githubusercontent.com/riatelab/linemap/master/img/mordor2.png)
 
 ![](https://camo.githubusercontent.com/69feb21aeb13f1b04f4bd9e3f1e9beea93c3f94f6b3bea765bf71260ee97777d/68747470733a2f2f6d746d782e6769746875622e696f2f626c6f672f636172746f5f6c69676e65735f66696c65732f6669677572652d68746d6c2f6c796f6e5f706f702d312e706e67)
 
-See: https://github.com/riatelab/linemap
+See https://github.com/riatelab/linemap
 
-[](https://miro.medium.com/max/2400/1*Ykyf7xIIvXh9GiuMdTI8AQ.png)
+![](https://miro.medium.com/max/2400/1*Ykyf7xIIvXh9GiuMdTI8AQ.png)
 
-See: https://github.com/ColCarroll/ridge_map and https://towardsdatascience.com/beautiful-ridge-maps-with-python-640906a30e10
+See https://github.com/ColCarroll/ridge_map and https://towardsdatascience.com/beautiful-ridge-maps-with-python-640906a30e10
 
 
 
-# Kernel smoothing - contours
+# Kernel smoothing / contour / heat map
 
 Kernel smoothing allows showing major trends in spatial distribution. Such map is sometimes called "heat map".
 
@@ -70,17 +72,14 @@ Contour maps
 
 See https://observablehq.com/collection/@d3/d3-contour
 
-[](https://raw.githubusercontent.com/riatelab/tanaka/master/img/circle.png)
+![](https://raw.githubusercontent.com/riatelab/tanaka/master/img/circle.png)
 
 See https://github.com/riatelab/tanaka
 
-See http://www.dwtkns.com/density/
+See another possibility: http://www.dwtkns.com/density/
 
 
 
-# 3D
-
-![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
 
 # Orientation - stream - animation
 
@@ -88,8 +87,19 @@ Orientation can be used to show changes.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/orientation.png)
 
-See: https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
+See https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
+
+Animations
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/animation.png)
 
-See: https://ihcantabria.github.io/Leaflet.CanvasLayer.Field/example_VectorFieldAnim_With_ScalarField.html
+See https://ihcantabria.github.io/Leaflet.CanvasLayer.Field/example_VectorFieldAnim_With_ScalarField.html
+
+
+
+
+# 3D
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
+
+NB: These visualisations "hide" part of the data, which are located behind peeks.
