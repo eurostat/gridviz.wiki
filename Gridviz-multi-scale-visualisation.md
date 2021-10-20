@@ -1,4 +1,4 @@
-This page describes the multi-scale visualisation mechanism of GridViz.
+This page describes the multi-scale visualisation mechanism of Gridviz.
 
 # Why
 
