@@ -1,3 +1,7 @@
+This page present the tiling mecanism of GridViz.
+
+# Why
+
 It is not always pertinent and efficient to download and render an entire gridded dataset: only the part of the dataset which concern the space portion that is being visualised is really necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
 
 Implementing tiling requires the following elements:
@@ -6,6 +10,9 @@ Implementing tiling requires the following elements:
 - A format, that is thin enough for data transfer and fast to parse/decode on the client side
 - A tiling library to tile some input gridded datasets and publish them on the server side so that it can be consumed by a gridviz client.
 - Enhanced capabilities of the client to be able to retrieve, decode and render gridded tiled data. A cache structure on the client side might be necessary, to store and index the downloaded tiles and avoid requesting them several times.
+
+
+
 
 # Tiling scheme proposition
 
