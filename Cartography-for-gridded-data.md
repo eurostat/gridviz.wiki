@@ -1,6 +1,9 @@
-The objective of adopting a client-side rendering approach is to enable more dynamic and user focused visualisations. Here are some possible visualisation techniques.
+Gridded statistics are most of the time shown using color shade variations. This page lists possible more advanced cartographic technics for more advanced visualisations.
+
+TODO
 
 # Kernel smoothing / heat map
+
 This allow showing major trends in spatial distribution, removing the MAUP effect.
 
 The user could be offered to switch among different representations and adjust parameters (class breaks, color ramps, kernel radius, symbol shapes, etc.) to allow improved exploration of the data.
