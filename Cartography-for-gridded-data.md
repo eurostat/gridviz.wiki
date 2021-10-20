@@ -1,4 +1,4 @@
-Gridded statistics are most of the time shown using color shade variations. This page lists possible more advanced cartographic technics for more advanced visualisations, especially for multivariate visualisation.
+Gridded statistics are most of the time shown using color shade variations. This page lists possible more advanced cartographic technics for more advanced visualisation, especially for multivariate visualisation.
 
 # Color and size
 
