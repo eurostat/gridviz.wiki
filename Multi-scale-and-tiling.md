@@ -28,8 +28,8 @@ In practice, a gridded dataset could be defined that way:
 
 ### Choice
 
-<TODO> discuss and decide on the approach to adopt.
 For gridviz, continuous zooming seems to be the most suitable approach.
+TODO: need to discuss/justify the reasons ?
 
 ## Tiling
 
@@ -68,7 +68,25 @@ For a geographic extent (xMin, xMax, yMin, yMax), the tiles to retrieve are with
 
 ### Format proposition
 
-TODO
+For the tile format, a first simple encoding would be CSV, with the following columns:
+- 2 columns **x** and **y**, giving the coordinates **(xt,yt)** of the grid cell **within the tile**. These coordinate values should thus be within [0,S-1].
+- One or several columns with statistical values for each cell. These values do not have necessarly to be numerical.
+
+The geographical coordinates of a grid cell can thus be retrieved with:
+- x = xMin + xt*R
+- y = yMin + yt*R
+
+
+Note 1: Not all cells need to be provided in each tile. The meaning of a missing cell has however to be agreed - it could mean "absence of data" or "0".
+
+Note 2: Existing format and tools for tiled data are [cogeo](https://www.cogeo.org/) which could be used with [geotiffjs](https://geotiffjs.github.io/). See also [flatgeobuf](https://flatgeobuf.org/)
+
+For the tiled structure, the tiles are organised to be retrieved easily, indexed by coordinate. A tiled dataset is published under a **baseURL**, with each tile under the URL **baseURL/xT/yT.csv**, where **(xT, yT)** is the coordinates pair of a tile in the tiling scheme. In addition to the tile data, information on the tiling sheme are published in a **baseURL/index.json** file. This file contains all information required by the client to interpret the tiled data. It includes:
+- The CRS
+- The geographic coordinates of the bottom left point of the tiling grid **(x0, y0)**.
+- The grid resolution **R**.
+- The tile size **S**.
+- The list of statistical values provided, and any useful information on them.
 
 ### Client
 
