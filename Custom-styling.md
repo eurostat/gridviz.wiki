@@ -1,20 +1,14 @@
+To display grid cells, a typical grid statistics visualisation tool would simply go through the list of cells, for each of them select the color corresponding to the statistical value, and then fill a square with this color at the location of the grid cell.
+
+GridViz is designed to allow more advanced visualisation techniques such as the ones presented on [this page](https://github.com/eurostat/gridviz/wiki/Cartography-for-gridded-data).
+
+For this purpose, each visualisation type should be designed at the level of a group of cells (and not at the level of each individual cell) through a generic function **draw(cells, style)** where **cells** is the list of cells to display (typically the ones within the viewer viewport) and **style** is an object describing all parameters of the visualisation style.
 
 TODO
-explain motivation: Propose advanced ways to style the cells.
-basic: color.
-More advanced, mixing indicators: Size + color. Composition.
 
-TODO
-Make possible to define these styles. Propose enriched way to render cell data, static. Propose also developers to add new styles, in javascript.
 
-TODO
-explain requirements
-Rendering function: draw(cells).
-- basic primitives: draw rectangle/line
-- cell structure
 
-TODO
-example for already known styles
+
 
 Make contours, from geotiff data: https://observablehq.com/@d3/geotiff-contours-ii
 
