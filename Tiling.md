@@ -53,7 +53,14 @@ For the tiled structure, the tiles are organised to be retrieved easily, indexed
 - The tile size **S**.
 - The list of statistical values provided, and any useful information on them.
 
-# Handling tiled data on client side
+# Producing tiled grid
+
+This section describes the process and tools to make tiled grids from input grids.
+
+In Java:
+https://github.com/eurostat/JGiscoTools/tree/master/modules/gproc/src/main/java/eu/europa/ec/eurostat/jgiscotools/gisco_processes/gridtiling
+
+# Handling a tiled grid on client side
 
 This section describes the mechanisms allowing the client to handle such tiled grid data.
 
