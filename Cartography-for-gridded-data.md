@@ -2,6 +2,17 @@ Gridded statistics are most of the time shown using color shade variations. This
 
 TODO
 
+
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/3d.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/lines_bertin.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.png)
+![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_color.png)
+
+
 # Kernel smoothing / heat map
 
 This allow showing major trends in spatial distribution, removing the MAUP effect.
