@@ -4,7 +4,9 @@ This page present the tiling mecanism of GridViz.
 
 It is not always pertinent and efficient to download and render an entire gridded dataset: only the part of the dataset which concern the space portion that is being visualised is really necessary. Tiling mechanism offers the solution for that, by decomposing the dataset into chunks which relate to different portions of space. This mechanism is crucial especially for very larger datasets (with high resolution), which are usually shown only for large scale, and thus only for small portions of space. See [this document](http://ahahah.eu/data/doc/gisscience2012_gaffuri_draft.pdf).
 
-Implementing tiling requires the following elements:
+# Components
+
+Implementing tiling requires the following components:
 
 - A tiling scheme, which defines how a grid is decomposed into chunks. The chunks should have a pertinent size, neither too large, nor too small. The tiling scheme should be described in such a way that it is known by gridviz tool (that is it should be able to get the necessary data for each space portion). It should be independant from the CRS, so that it can be used with different datasets.
 - A format, that is thin enough for data transfer and fast to parse/decode on the client side
