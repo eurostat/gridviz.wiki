@@ -1,3 +1,7 @@
+This page describes the multi-scale visualisation mechanism of GridViz.
+
+# Why
+
 For an efficient exploration across scales, the application should show suitable data for each zoom level. It should offer the possibility to define different gridded datasets (and styles) depending on the zoom level. In general, higher resolution grids should be shown for larger scales - and larger resolution grids should be shown for small scales.
 
 A good indicator to determine if a gridded dataset is suitable for a zoom level is its resolution compared to screen pixel size:
