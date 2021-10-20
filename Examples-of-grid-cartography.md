@@ -1,8 +1,9 @@
-The objective of adopting a client-side rendering approach is to enable more dynamic and user focused visualisations. Here are some possible visualisation techniques. The user could be offered to switch among different representations and adjust parameters (class breaks, color ramps, kernel radius, symbol shapes, etc.) to allow improved exploration of the data.
+The objective of adopting a client-side rendering approach is to enable more dynamic and user focused visualisations. Here are some possible visualisation techniques.
 
-Kernel smoothing / heat map
+# Kernel smoothing / heat map
 This allow showing major trends in spatial distribution, removing the MAUP effect.
 
+The user could be offered to switch among different representations and adjust parameters (class breaks, color ramps, kernel radius, symbol shapes, etc.) to allow improved exploration of the data.
 
 See:
 
@@ -10,18 +11,19 @@ https://www.insee.fr/en/statistiques/fichier/3635545/imet131-l-chapitre-8.pdf
 
 https://www.researchgate.net/publication/262605807_Kernel_density_estimation_and_hotspot_mapping_Examining_the_influence_of_interpolation_method_grid_cell_size_and_bandwidth_on_crime_forecasting
 
-Proportional symbols (aka "bubble maps")
+# Proportional symbols (aka "bubble maps")
 Image result for bertin visualisation lines
 Combination size/color
 bivariate legend key
 
  
 
-Bivariate color scale - size/color
+# Bivariate color scale - size/color
 
 
-3D
- Image result for population map 3d
+# 3D
+
+Image result for population map 3d
 
 Other similar example: https://observablehq.com/@d3/spike-map?collection=@observablehq/county-maps
 
@@ -29,12 +31,12 @@ Equivalent in R:
 https://github.com/riatelab/linemap
 https://github.com/riatelab/tanaka
 
-Orientation / color value / size
+# Orientation / color value / size
 On the use of orientation to show changes: https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
 
-Composition
+# Composition
 At each grid cell, show a symbol (like a pie chart) giving some composition. For example, the population composition by age.
 
-graduated symbol map
+# Graduated symbol map
 
 http://bostonography.com/2013/halftones-walsh-connolly/
