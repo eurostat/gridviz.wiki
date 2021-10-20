@@ -1,3 +1,7 @@
+This page presents how GridViz styles are defined.
+
+# Generic style
+
 A typical visualisation tool would simply go through the list of cells to display, and for each of them, select the color corresponding to the cell value, and then fill a square with this color at the location of the grid cell. GridViz is designed to allow more advanced visualisation techniques such as the ones presented on [this page](https://github.com/eurostat/gridviz/wiki/Cartography-for-gridded-data).
 
 For this purpose, GridViz allows defining several visualisation styles. Each style is designed at the level of a group of cells (and not at the level of each individual cell) through a generic function **draw(cells, style)** where **cells** is a list of cells to display (typically the ones within the viewer viewport) and **style** is an object describing all required parameters defining the visualisation style.
