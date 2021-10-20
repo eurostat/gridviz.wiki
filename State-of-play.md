@@ -14,3 +14,5 @@ This page lists of some existing tools and techniques for inspiration, as exampl
 - https://www.pixijs.com/ + zoomable https://www.npmjs.com/package/pixi-viewport
 - https://threejs.org/
 - http://www.stat.fi/org/avoindata/paikkatietoaineistot/vaestoruutuaineisto_1km_en.html - Example of an inefficient grid viewer which fails to visualize grid cells at large scales.
+- [cogeo](https://www.cogeo.org/), with [geotiffjs](https://geotiffjs.github.io/).
+- [flatgeobuf](https://flatgeobuf.org/)
