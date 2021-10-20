@@ -16,7 +16,7 @@ Grid cells can be shown with different colors, size or both combined.
 
 See http://bostonography.com/2013/halftones-walsh-connolly/
 
-NB: Different cell shapes could also be used to differenciate them.
+NB: Different cell shapes (square, circle, diamond, rectangle, triangle, etc.) could also be used to differenciate them.
 
 # Composition
 
