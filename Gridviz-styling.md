@@ -1,4 +1,4 @@
-This page presents how GridViz styles are defined.
+This page presents how Gridviz styles are defined.
 
 # Generic style
 
