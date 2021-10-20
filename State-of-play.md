@@ -1,6 +1,4 @@
-### State of play
-
-List of some existing tools and techniques for inspiration, as examples (good or bad), on interactive visualisation of gridded statistics.
+This page lists of some existing tools and techniques for inspiration, as examples (good or bad), on interactive visualisation of gridded statistics.
 
 http://bl.ocks.org/letmaik/e71eae5b3ae9e09f8aeb288c3b95230b - Starting point for using a canvas grid with Leaflet
 https://dancooksonresearch.carto.com/u/dancookson/viz/49ca276c-adf9-454a-8f64-0ccf0e46eed0/embed_map - Based on raster data - no client side rendering. Mechanisms to allow mouse over tooltips with values (based on UTF grids approach certainly).
@@ -16,19 +14,3 @@ https://ihcantabria.github.io/Leaflet.CanvasLayer.Field/example_VectorFieldAnim_
 https://www.pixijs.com/ + zoomable https://www.npmjs.com/package/pixi-viewport
 https://threejs.org/
 http://www.stat.fi/org/avoindata/paikkatietoaineistot/vaestoruutuaineisto_1km_en.html - Example of an inefficient grid viewer which fails to visualize grid cells at large scales.
-TODO: list existing initiatives in NSIs on grid visualisation.
-
-National gridded stats:
-
-NO: https://ogc.ssb.no/wfs.ashx?service=WFS&request=GetCapabilities
-FR: https://www.insee.fr/fr/statistiques/4176290?sommaire=4176305
-NL: https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/kaart-van-100-meter-bij-100-meter-met-statistieken and https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/kaart-van-500-meter-bij-500-meter-met-statistieken.
-
-International gridded stats:
-
-CORINE https://land.copernicus.eu/pan-european/corine-land-cover/lcc-2012-2018?tab=download
-NASA Earth Data: https://sedac.ciesin.columbia.edu/search/data?contains=Gridded
-
-
-See: https://www.eea.europa.eu/data-and-maps/explore-interactive-maps/land-take-2000-2018 Here is an example of extremely rich and detailled gridded dataset which cannot be visualised properly with current techniques. This provides an interesting application case for the future viewer.
-
