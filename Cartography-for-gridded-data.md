@@ -2,7 +2,7 @@ Gridded statistics are most of the time shown using color shade variations. This
 
 # Color and size
 
-Grid cells can be shown with different colors, size or both combined.
+Grid cells can be shown with different colors, size or both combined (when showing 2 variables):
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/size_bertin.jpg)
 
@@ -12,7 +12,13 @@ Grid cells can be shown with different colors, size or both combined.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.jpg)
 
-NB: Different cell shapes (square, circle, diamond, rectangle, triangle, etc.) could also be used to differenciate them.
+To show the spatial relation between two or several variables, several symbols can also be shown next to each other:
+
+![](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
+
+See http://bostonography.com/2013/halftones-walsh-connolly/
+
+NB: Different cell shapes (square, circle, diamond, rectangle, triangle, etc.) could also be used to differentiate them.
 
 # Composition
 
@@ -20,17 +26,11 @@ For statistical variables showing a breakdown of a total (example: population by
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
 
-![](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
-
-See http://bostonography.com/2013/halftones-walsh-connolly/
-
 Possible implementations:
 - Pie charts
-- Multiple circles
 - Donuts
 - Flags
 - Stripped circles
-
 
 (TODO insert image)
 
@@ -58,7 +58,7 @@ See https://github.com/ColCarroll/ridge_map and https://towardsdatascience.com/b
 
 # Kernel smoothing / contour / heat map
 
-Kernel smoothing allows showing major trends in spatial distribution. Such map is sometimes called "heat map".
+Kernel smoothing allows showing major trends in a spatial distribution. Such map is sometimes called "heat map". The smoothed values can be shown using hypsometric tints or contour lines, or both combined.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/kernel_smoothing.png)
 
@@ -85,13 +85,13 @@ See another possibility: http://www.dwtkns.com/density/
 
 # Orientation - stream - animation
 
-Orientation can be used to show changes.
+Orientation can be used to show changes. The orientation of the symbol (typically a segment) can be proportional to a variation. The width and color of the segment can be used to show other variables.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/orientation.png)
 
 See https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
 
-Animations
+Animations: Screen symbols may be animated, the amplitude and direction of the movement being linked to a change of a variable.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/animation.png)
 
