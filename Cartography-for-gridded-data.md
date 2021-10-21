@@ -12,10 +12,6 @@ Grid cells can be shown with different colors, size or both combined.
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/bivariate2.jpg)
 
-![](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
-
-See http://bostonography.com/2013/halftones-walsh-connolly/
-
 NB: Different cell shapes (square, circle, diamond, rectangle, triangle, etc.) could also be used to differenciate them.
 
 # Composition
@@ -24,11 +20,17 @@ For statistical variables showing a breakdown of a total (example: population by
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/composition_ring.png)
 
+![](https://bostonography.com/wp-content/uploads/2013/11/HalftoneMayorElect2013_sm.jpg)
+
+See http://bostonography.com/2013/halftones-walsh-connolly/
+
 Possible implementations:
 - Pie charts
+- Multiple circles
 - Donuts
 - Flags
 - Stripped circles
+
 
 (TODO insert image)
 
