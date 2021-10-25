@@ -48,7 +48,7 @@ draw(cells, style){
 ## Kernel smoothing
 
 draw(cells, style){
-- apply kernel smoothing for the cell values to get new values: The new value of a cell becomes the weighted average of its neighboring cells. This could rely on an external library.
+- apply kernel smoothing for the cell values to get new values: The new value of a cell becomes the weighted average of its neighboring cells. This could rely on an external library. See for example https://observablehq.com/@uwdata/fast-kde
 - draw the cells with these new smoothed values, using color by value legend.
 
 }
