@@ -68,6 +68,8 @@ See https://www.insee.fr/en/statistiques/fichier/3635545/imet131-l-chapitre-8.pd
 
 See https://www.inwt-statistics.com/read-blog/the-representation-of-corona-incidence-figures-in-space-and-time.html and https://www.inwt-statistics.com/read-blog/covid-19_heat-map_of-local_7-day_incidences_over_time.html and https://cran.r-project.org/web/packages/Kernelheaping/index.html
 
+See https://observablehq.com/@uwdata/fast-kde
+
 Contour maps
 
 ![](https://github.com/eurostat/gridviz/raw/master/docs/wiki/img/contours.png)
