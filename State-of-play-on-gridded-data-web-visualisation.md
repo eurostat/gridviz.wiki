@@ -13,7 +13,6 @@ This page lists of some existing tools and techniques for inspiration, as exampl
 - https://ihcantabria.github.io/Leaflet.CanvasLayer.Field/example_VectorFieldAnim_With_ScalarField.html - Select 'derived magnitude' to see - how an ASCII file is rendered onto the canvas. Code here: https://github.com/IHCantabria/Leaflet.CanvasLayer.Field/blob/master/src/ScalarField.js
 - https://www.pixijs.com/ + zoomable https://www.npmjs.com/package/pixi-viewport
 - https://threejs.org/
-- http://www.stat.fi/org/avoindata/paikkatietoaineistot/vaestoruutuaineisto_1km_en.html - Example of an inefficient grid viewer which fails to visualize grid cells at large scales.
 - [cogeo](https://www.cogeo.org/), with [geotiffjs](https://geotiffjs.github.io/).
 - [flatgeobuf](https://flatgeobuf.org/)
 
@@ -23,4 +22,5 @@ This page lists of some existing tools and techniques for inspiration, as exampl
 - SI: https://gis.stat.si/#lang=en
 - IT: http://gisportal.istat.it/GriAnalyst
 - FI: https://kartta.paikkatietoikkuna.fi/?lang=en
+- FI: http://www.stat.fi/org/avoindata/paikkatietoaineistot/vaestoruutuaineisto_1km_en.html - Example of an inefficient grid viewer which fails to visualize grid cells at large scales.
 - PL: https://geo.stat.gov.pl/imap/?locale=en
