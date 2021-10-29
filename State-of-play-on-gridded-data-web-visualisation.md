@@ -16,6 +16,7 @@ This page lists of some existing tools and techniques for inspiration, as exampl
 - [cogeo](https://www.cogeo.org/), with [geotiffjs](https://geotiffjs.github.io/).
 - [flatgeobuf](https://flatgeobuf.org/)
 
+Some examples of existing grid visualisations:
 
 - AT: https://www.statistik.at/atlas/?mapid=them_bevoelkerung_bevoelkerungsstand&layerid=layer1&sublayerid=sublayer0&languageid=1
 - EE: https://estat.stat.ee/StatistikaKaart/VKR
