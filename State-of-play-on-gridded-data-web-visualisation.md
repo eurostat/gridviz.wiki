@@ -16,3 +16,11 @@ This page lists of some existing tools and techniques for inspiration, as exampl
 - http://www.stat.fi/org/avoindata/paikkatietoaineistot/vaestoruutuaineisto_1km_en.html - Example of an inefficient grid viewer which fails to visualize grid cells at large scales.
 - [cogeo](https://www.cogeo.org/), with [geotiffjs](https://geotiffjs.github.io/).
 - [flatgeobuf](https://flatgeobuf.org/)
+
+
+- AT: https://www.statistik.at/atlas/?mapid=them_bevoelkerung_bevoelkerungsstand&layerid=layer1&sublayerid=sublayer0&languageid=1
+- EE: https://estat.stat.ee/StatistikaKaart/VKR
+- SI: https://gis.stat.si/#lang=en
+- IT: http://gisportal.istat.it/GriAnalyst
+- FI: https://kartta.paikkatietoikkuna.fi/?lang=en
+- PL: https://geo.stat.gov.pl/imap/?locale=en
