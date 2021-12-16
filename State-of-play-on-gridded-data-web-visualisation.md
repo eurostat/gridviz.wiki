@@ -25,3 +25,5 @@ Some examples of existing grid visualisations:
 - FI: https://kartta.paikkatietoikkuna.fi/?lang=en
 - FI: http://www.stat.fi/org/avoindata/paikkatietoaineistot/vaestoruutuaineisto_1km_en.html - Example of an inefficient grid viewer which fails to visualize grid cells at large scales.
 - PL: https://geo.stat.gov.pl/imap/?locale=en
+- NO: https://kart.ssb.no/
+- FR: https://statistiques-locales.insee.fr/#c=indicator&i=filosofi.med&s=2018&view=map10
